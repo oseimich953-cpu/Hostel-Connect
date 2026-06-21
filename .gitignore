@@ -1,0 +1,277 @@
+# ============================================
+# HOSTEL CONNECT - GITIGNORE FILE
+# ============================================
+
+# Environment and Configuration Files
+# ============================================
+.env
+.env.local
+.env.production
+.env.development
+.env.testing
+config.php.bak
+env_config.php.bak
+
+# IDE and Editor Files
+# ============================================
+# VS Code
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.suo
+*.user
+*.sln
+*.csproj
+
+# PHPStorm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# NetBeans
+nbproject/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Uploaded Files and Media
+# ============================================
+uploads/
+uploads/hostels/
+uploads/rooms/
+uploads/profiles/
+uploads/receipts/
+uploads/gallery/
+uploads/temp/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.pdf
+*.mp4
+*.mov
+
+# But keep placeholder files
+!uploads/.gitkeep
+!uploads/hostels/.gitkeep
+!uploads/rooms/.gitkeep
+!uploads/profiles/.gitkeep
+!uploads/receipts/.gitkeep
+
+# Log Files
+# ============================================
+*.log
+error_log
+access_log
+debug.log
+logs/
+*.log.*
+
+# Cache and Temporary Files
+# ============================================
+cache/
+tmp/
+temp/
+*.cache
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+
+# Composer
+# ============================================
+vendor/
+composer.phar
+composer.lock
+composer.lock.bak
+
+# Node Modules (if using any frontend build tools)
+# ============================================
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Compiled Files
+# ============================================
+*.class
+*.exe
+*.dll
+*.so
+*.o
+*.a
+
+# Database Backups
+# ============================================
+*.sql
+*.sql.gz
+*.sql.zip
+backup_*.sql
+database_backup/
+db_backup/
+
+# Session Files
+# ============================================
+sessions/
+sess_*
+
+# System Files
+# ============================================
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# OS X
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+.directory
+*.pid
+*.socket
+
+# Windows
+*.dll
+*.exe
+*.sys
+*.cab
+
+# Security Files
+# ============================================
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+certificates/
+ssl/
+
+# Test and Coverage Files
+# ============================================
+coverage/
+tests/_output/
+tests/_support/_generated/
+phpunit.xml
+.phpunit.result.cache
+
+# Documentation
+# ============================================
+docs/_build/
+docs/api/
+*.pdf
+*.epub
+
+# Archive Files
+# ============================================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.bz2
+
+# Project Specific
+# ============================================
+# Local configuration overrides
+config.local.php
+database.local.php
+
+# Payment gateway logs
+paystack_*.log
+hubtel_*.log
+
+# Error reports
+error_reports/
+php_errors.log
+
+# User uploaded receipts - keep confidential
+receipts_*/
+
+# Temporary uploads during processing
+temp_uploads/
+
+# Debug files
+debug_*.php
+test_*.php
+*_test.php
+*_debug.php
+temp_*.php
+
+# Backup files created by editors
+*.php~
+*.html~
+*.css~
+*.js~
+*.sql~
+
+# IDE workspace files
+*.code-workspace
+
+# Docker files (if using)
+docker-compose.override.yml
+.env.docker
+
+# Production specific
+production_config.php
+staging_config.php
+
+# API key files
+api_keys.json
+keys.json
+secrets.json
+
+# Mailer logs
+mail.log
+mailer.log
+
+# Caching directories
+cache/
+twig_cache/
+smarty_cache/
+
+# Build outputs
+dist/
+build/
+release/
+
+# PHPUnit
+.phpunit.result.cache
+.coverage
+
+# Xdebug
+.xdebug.log
+xdebug.log
+
+# Laravel Ignition (if using)
+.flare
+.ignition
+
+# Storage (if using Laravel-style structure)
+storage/
+bootstrap/cache/
+
+# ============================================
+# ALLOWANCE - Important files to keep
+# ============================================
+!.gitignore
+!.env.example
+!uploads/.gitkeep
+!config/.gitkeep
+!logs/.gitkeep
